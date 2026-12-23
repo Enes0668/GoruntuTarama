@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Enes Melih Eroğlu\\Desktop\\görüntütarama\\görüntütarama.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Enes Melih Eroğlu\\Desktop\\görüntütarama\\görüntütarama.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Enes Melih Eroğlu\\Desktop\\görüntütarama\\görüntütarama.csproj",
+        "projectName": "görüntütarama",
+        "projectPath": "C:\\Users\\Enes Melih Eroğlu\\Desktop\\görüntütarama\\görüntütarama.csproj",
+        "packagesPath": "C:\\Users\\Enes Melih Eroğlu\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Enes Melih Eroğlu\\Desktop\\görüntütarama\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Enes Melih Eroğlu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Fast Reports\\.NET\\2026.2.8\\FastReport .NET Avalonia Pack Trial\\Nugets": {},
+          "C:\\Program Files (x86)\\Fast Reports\\.NET\\2026.2.8\\FastReport .NET Mono Pack Trial\\Nugets": {},
+          "C:\\Program Files (x86)\\Fast Reports\\.NET\\2026.2.8\\FastReport .NET WPF Pack Trial\\Nugets": {},
+          "C:\\Program Files (x86)\\Fast Reports\\.NET\\2026.2.8\\FastReport .NET WinForms Pack Trial\\Nugets": {},
+          "C:\\Program Files (x86)\\Fast Reports\\.NET\\2026.2.8\\FastReport Business Graphics .NET Trial\\Nuget": {},
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "11.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
+          "targetAlias": "net8.0-windows",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

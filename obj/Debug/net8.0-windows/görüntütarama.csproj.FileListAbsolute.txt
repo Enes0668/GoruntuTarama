@@ -1,0 +1,35 @@
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.Form1.resources
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.csproj.GenerateResource.cache
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.AssemblyInfoInputs.cache
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.AssemblyInfo.cs
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.csproj.CoreCompileInputs.cache
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.exe
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.deps.json
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.runtimeconfig.json
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.dll
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.pdb
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.dll
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\refint\görüntütarama.dll
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.pdb
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.genruntimeconfig.cache
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\ref\görüntütarama.dll
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\obj\Debug\net8.0-windows\g_r_nt_t.CEE768E4.Up2Date
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.exe
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.deps.json
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.runtimeconfig.json
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.dll
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.pdb
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.Form1.resources
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.csproj.GenerateResource.cache
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.AssemblyInfoInputs.cache
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.AssemblyInfo.cs
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.csproj.CoreCompileInputs.cache
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.dll
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\refint\görüntütarama.dll
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.pdb
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\görüntütarama.genruntimeconfig.cache
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\ref\görüntütarama.dll
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\obj\Debug\net8.0-windows\g_r_nt_t.CEE768E4.Up2Date
+C:\Users\Enes Melih Eroğlu\Desktop\görüntütarama\bin\Debug\net8.0-windows\görüntütarama.runtimeconfig.dev.json

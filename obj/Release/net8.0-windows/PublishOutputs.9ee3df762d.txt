@@ -1,0 +1,5 @@
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Release\net8.0-windows\publish\görüntütarama.exe
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Release\net8.0-windows\publish\görüntütarama.dll
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Release\net8.0-windows\publish\görüntütarama.deps.json
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Release\net8.0-windows\publish\görüntütarama.runtimeconfig.json
+C:\Users\sinan\source\repos\görüntütarama\görüntütarama\bin\Release\net8.0-windows\publish\görüntütarama.pdb
